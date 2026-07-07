@@ -1,0 +1,12 @@
+name = "cloudflare-d1-game-leaderboard"
+main = "src/index.ts"
+compatibility_date = "2024-04-03"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "game_leaderboard"
+database_id = "your-database-id-here"
+
+[vars]
+# In production, use `wrangler secret put GAME_SECRET_KEY` instead
+GAME_SECRET_KEY = "dev_secret_key_123"

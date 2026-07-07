@@ -1,0 +1,17 @@
+{
+  "name": "cloudflare-d1-game-leaderboard",
+  "version": "1.0.0",
+  "description": "Serverless game leaderboard using Cloudflare D1",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:init": "wrangler d1 execute game_leaderboard --local --file=./schema.sql"
+  },
+  "dependencies": {
+    "hono": "^4.0.0"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0",
+    "typescript": "^5.0.0"
+  }
+}
